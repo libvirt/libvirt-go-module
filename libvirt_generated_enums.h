@@ -1157,8 +1157,11 @@
 #  if !LIBVIR_CHECK_VERSION(11, 6, 0)
 #    define VIR_DOMAIN_EVENT_STOPPED_RECREATED 7
 #  endif
+#  if !LIBVIR_CHECK_VERSION(12, 10, 0)
+#    define VIR_DOMAIN_EVENT_STOPPED_REBOOT 8
+#  endif
 #  if !LIBVIR_CHECK_VERSION(0, 9, 10)
-#    define VIR_DOMAIN_EVENT_STOPPED_LAST 8
+#    define VIR_DOMAIN_EVENT_STOPPED_LAST 9
 #  endif
 
 /* enum virDomainEventSuspendedDetailType */
